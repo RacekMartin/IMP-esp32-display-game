@@ -58,3 +58,8 @@ build/
 managed_components/
 sdkconfig.old
 .vscode/
+.devcontainer/
+dodatek.txt
+dokumentacia.pdf
+images/both_top_pov.jpeg
+images/joystick_and_display_wiring.jpeg
